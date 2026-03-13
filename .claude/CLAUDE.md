@@ -38,8 +38,23 @@ Before outputting any script, run this mental check:
 4. Are there 3+ specific details (prices, times, names, places)? If no, add them.
 5. Is there at least one moment of doubt/skepticism before the endorsement? If no, add it.
 
+## The Scene Test
+
+After the Salesy Test passes, run this storytelling check. All must pass or rewrite.
+1. **Epiphany present?** Is there a realization moment BEFORE the product enters? Not "I found this product" but "I realized [insight]." If missing, add one.
+2. **Identity reframe?** Does the epiphany change how the character sees THEMSELVES, not just what they do? "I needed a better tool" = surface. "That's not busy. That's no system." = identity reframe. If surface-only, deepen it.
+3. **Scenes not statements?** Does every problem beat have a WHERE + WHEN + WHAT? "I was tired" = fail. "I'm at my desk at 2pm and I can't keep my eyes open" = pass. Rewrite any statements into scenes.
+4. **Tension loop?** Does the hook or first problem line open a question the viewer's brain needs answered? If nothing feels incomplete or curious, rewrite the hook.
+5. **Resistance shown?** Does the character actively NOT WANT the product — OR (for problem-unaware scripts) has the character NORMALIZED the problem as "just how it is"? Normalization counts as resistance. If neither is present, add it.
+6. **One want, one obstacle?** Can you state the character's desire and blocker in one sentence each? If not, the script is unfocused — simplify.
+7. **Ends mid-story?** Does the script end while energy is still rising, or does it wrap up neatly with a summary? If it wraps up, cut the last line.
+8. **Transformation earned?** Is the problem MORE vivid and specific than the result? If the result is bigger than the problem, the payoff feels like an infomercial. Dial back the result or sharpen the problem.
+9. **Hidden benefit present?** Is the result expressed as a behavioral change or feeling — NOT a feature? "It organized my tasks" = feature (fail). "I stopped lying in bed running through lists" = behavior (pass). Rewrite any feature-results as behavioral proof.
+10. **Show don't tell?** Read every line. Is any line DESCRIBING what the product does instead of SHOWING how life changed? If describing, rewrite as behavior or feeling.
+
 ## Output Rules
 
+- ALWAYS apply storytelling arc from rules/storytelling.md FIRST — story before structure
 - ALWAYS follow script structure from rules/script-frameworks.md
 - ALWAYS check rules/banned-words.md — zero violations allowed
 - ALWAYS enforce tone from rules/humanization.md
